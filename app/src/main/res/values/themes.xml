@@ -1,0 +1,6 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.GuessNumber2" parent="Theme.AppCompat.Light.DarkActionBar">
+    </style>
+
+    <style name="Theme.GuessNumber2" parent="Base.Theme.GuessNumber2" />
+</resources>
